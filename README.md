@@ -1,6 +1,3 @@
-# GitHub Profile README
-
-````markdown
 <div align="center">
 
 # Hey, I'm Vinicius 👋
@@ -161,4 +158,3 @@ I'm especially interested in **Software Engineering, AEM, Quality Engineering, A
 [GitHub](https://github.com/vinidyoxes)
 
 </div>
-```
