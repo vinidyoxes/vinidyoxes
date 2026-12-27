@@ -1,160 +1,48 @@
-<div align="center">
+# Hi, I'm Vinicius Henrique 👋
 
-# Hey, I'm Vinicius 👋
+**Software & QA Engineer** · São Paulo, Brazil · Open to international opportunities
 
-### Software Engineer | AEM • Quality Engineering • Automation • AI
+[LinkedIn](https://www.linkedin.com/in/viniciushenrique-silva/) · [Portfolio](https://vinidyoxes.vercel.app) · [Behance](https://www.behance.net/vinidyoxes)
 
-I build enterprise web experiences, internal tools and automation solutions that make engineering workflows simpler and more efficient.
+I build tools for the people who publish and test websites in **Adobe Experience Manager (AEM)**. My work ranges from Chrome extensions that help authors switch between languages to automated tests that show engineers what broke before a release.
 
-📍 São Paulo, Brazil &nbsp;•&nbsp; 🌎 Open to international opportunities
+I started in UX/UI design and front-end development. That background still shapes how I approach QA. When a test fails, I want the person reading the report to know which page to open and how to reproduce the issue.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vinicius_Henrique-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viniciushenrique-silva/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-vinidyoxes-000000?style=flat&logo=vercel&logoColor=white)](https://vinidyoxes.vercel.app)
+## Selected work
 
-</div>
+### AEM Productivity Extension
+Around **25 people** use this internal Chrome extension. I built it so authors and QA reviewers can jump from a page to its editor, preview another locale, or start a rollout without manually rebuilding AEM URLs.
 
----
+`JavaScript` `Manifest V3` `AEM Sites`
 
-## 👨‍💻 About Me
+### QA Local Pipeline
+I built a Playwright suite that starts its own Node.js app, so tests can run independently of a shared deployment. GitHub Actions runs UI, API contract, redirect, and end-to-end checks and publishes reports with evidence for failed tests.
 
-I'm a **Software Engineer and QA Engineer** with a development background and experience working with enterprise-scale web platforms.
+`TypeScript` `Playwright` `Node.js` `GitHub Actions`
 
-My main specialization is **Adobe Experience Manager (AEM)**, where I work across development, authoring, publishing, troubleshooting and quality engineering.
+### QA Reporter
+During multilingual reviews, it's easy to lose track of which version of a page had a defect. I built a browser tool that pairs each finding with the exact URL and generates an approval or rejection report from those notes.
 
-I started from **UX/UI and Web Development**, moved into enterprise development, and later expanded into **Quality Engineering, automation and AI-powered solutions**.
+`JavaScript` `Tampermonkey` `DOM APIs`
 
-One thing has remained consistent throughout my journey:
+### Enterprise AI Assistant
+I connected Slack to internal services through REST APIs so teammates could run routine workflows directly from a conversation. I built the assistant's skills in IBM watsonx Orchestrate and integrated the Node.js service with IBM Cloud Code Engine.
 
-> I like finding repetitive or inefficient processes and building tools to make them better.
+`Node.js` `Slack` `watsonx Orchestrate` `IBM Cloud`
 
-Today, I work across **QA Engineering, AEM, test automation and internal engineering tools**, while exploring how **AI agents and workflow automation** can improve software teams.
+## Engineering toolkit
 
----
+| Area | Technologies and practices |
+| --- | --- |
+| Quality engineering | Playwright, Cypress, risk-based testing, regression testing, release validation |
+| Adobe Experience Manager | HTL, Sling Models, components, templates, content fragments, publishing workflows |
+| Web development | TypeScript, JavaScript, React, Next.js, Node.js, HTML, CSS |
 
-## 🧩 What I Work With
+I'm currently exploring **OSGi services** for AEM and how AI agents can help teams automate recurring tasks.
 
-### 🧪 Quality Engineering
+## Education & languages
 
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat&logo=cypress&logoColor=white)
+- **Systems Analysis and Development** · IFSP, Campinas · Expected July 2028
+- **BSc in Computer Science** · FMU · 2021–2024
 
-`Functional Testing` `Regression Testing` `E2E Testing` `Risk-Based Testing` `Release Validation` `Defect Analysis`
-
-### 🅰️ Adobe Experience Manager
-
-`AEM Sites` `Components` `Templates` `HTL` `Sling Models` `CRXDE Lite`
-
-`Content Fragments` `Experience Fragments` `Workflows` `Groovy` `Authoring` `Publishing`
-
-Currently expanding my backend AEM knowledge with **OSGi Services**.
-
-### 💻 Software Engineering
-
-![JavaScript](https://img.shields.io/badge/JavaScript-05122A?style=flat&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-05122A?style=flat&logo=typescript)
-![React](https://img.shields.io/badge/React-05122A?style=flat&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-05122A?style=flat&logo=nextdotjs)
-![Node.js](https://img.shields.io/badge/Node.js-05122A?style=flat&logo=nodedotjs)
-![HTML5](https://img.shields.io/badge/HTML5-05122A?style=flat&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-05122A?style=flat&logo=css3)
-
-### 🤖 AI & Automation
-
-![IBM](https://img.shields.io/badge/watsonx_Orchestrate-052FAD?style=flat&logo=ibm&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-05122A?style=flat&logo=nodedotjs)
-![Slack](https://img.shields.io/badge/Slack-05122A?style=flat&logo=slack)
-
-`AI Workflows` `Conversational AI` `API Integrations` `Workflow Automation` `Internal Tools`
-
----
-
-## 🚀 Selected Engineering Projects
-
-### 🧩 AEM Productivity Extension
-
-Internal Chrome extension built with **JavaScript** to improve day-to-day workflows when working with Adobe Experience Manager.
-
-- Simplifies navigation between AEM modes and paths
-- Automates repetitive AEM operations
-- Reduces manual steps in development and QA workflows
-- Used by teams of approximately **25 people**
-
-**Tech:** `JavaScript` `Chrome Extensions` `AEM`
-
----
-
-### 🤖 Enterprise AI Assistant
-
-Internal AI assistant developed using **Node.js and IBM watsonx Orchestrate** to automate operational workflows.
-
-- Built workflows and skills with watsonx Orchestrate
-- Integrated enterprise services through APIs
-- Integrated with Slack
-- Deployed/integrated with IBM Cloud services and Code Engine
-- Designed to reduce repetitive internal processes through conversational AI
-
-**Tech:** `Node.js` `watsonx Orchestrate` `REST APIs` `Slack` `IBM Cloud Code Engine`
-
----
-
-## 🧠 Currently Exploring
-
-```text
-AEM Backend Development
-├── OSGi Services
-├── Sling
-└── AEM Architecture
-
-Quality Engineering
-├── Playwright
-├── Cypress
-└── Test Automation
-
-AI Engineering
-├── AI Agents
-├── Workflow Automation
-└── Enterprise AI Integrations
-````
-
----
-
-## 🎓 Education
-
-**Technology Degree in Systems Analysis and Development**
-Federal Institute of São Paulo (IFSP) — Campinas Campus
-`Aug 2026 → Expected Jul 2028`
-
-**Bachelor's Degree in Computer Science**
-FMU
-`2021 → 2024`
-
----
-
-## 🛠️ Tools
-
-![Git](https://img.shields.io/badge/Git-05122A?style=flat\&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-05122A?style=flat\&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-05122A?style=flat\&logo=visualstudiocode)
-![Jira](https://img.shields.io/badge/Jira-05122A?style=flat\&logo=jira)
-
----
-
-## 🌎 Languages
-
-🇧🇷 Portuguese — Native
-🇺🇸 English — Advanced
-🇪🇸 Spanish — Intermediate
-
----
-
-<div align="center">
-
-### Let's build something useful.
-
-I'm especially interested in **Software Engineering, AEM, Quality Engineering, Automation and AI-powered developer tools**.
-
-[LinkedIn](https://www.linkedin.com/in/viniciushenrique-silva/) •
-[Portfolio](https://vinidyoxes.vercel.app) •
-[GitHub](https://github.com/vinidyoxes)
-
-</div>
+Portuguese (native) · English (advanced) · Spanish (intermediate)
